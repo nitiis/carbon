@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbon-Aware Scheduler Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-mesh"></div>
+    
+    <div class="container">
+        <header>
+            <h1>Carbon-Aware Workload Scheduler</h1>
+            <p>Real-time Kubernetes workload orchestration balancing carbon, cost, and latency.</p>
+        </header>
+
+        <main>
+            <div class="status-panel glass-panel">
+                <div class="status-header">
+                    <h2>Active Workload Region</h2>
+                    <span id="trigger-schedule" class="btn-primary" role="button" tabindex="0">Run Scheduler</span>
+                </div>
+                <div class="active-region-display">
+                    <div id="active-region-name" class="region-name pulse">Evaluating...</div>
+                    <div class="ping-indicator">
+                        <span class="ping-dot"></span>
+                        <span id="app-status">Waiting for data...</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="regions-grid" id="regions-grid">
+                <!-- Regions injected here by JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

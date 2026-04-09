@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: us-east
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: eu-west
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: asia-south
